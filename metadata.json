@@ -1,0 +1,5 @@
+{
+  "name": "Smart-resume",
+  "description": "A professional AI-powered resume builder with ATS optimization, multiple templates, and smart suggestions using Gemini.",
+  "requestFramePermissions": []
+}
